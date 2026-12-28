@@ -10,12 +10,12 @@ allowBuilds:
 blockExoticSubdeps: true
 
 catalog:
-  "@changesets/cli": ^3.0.3
-  "@types/react": ^19.2.14
-  "@types/react-dom": ^19.2.3
-  react: ~19.2.5
-  react-dom: ~19.2.5
-  react-native: ~0.83.6
+  "@changesets/cli": ^3.2.0
+  "@types/react": ^19.3.4
+  "@types/react-dom": ^19.3.0
+  react: ~19.3.1
+  react-dom: ~19.3.1
+  react-native: ~0.89.1
   typescript: ^6.0.3
 
 # package.json 의 engines 필드 강제
