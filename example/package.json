@@ -25,7 +25,7 @@
     "expo-build-properties": "~55.0.13",
     "expo-constants": "~55.0.15",
     "expo-dev-client": "~55.0.27",
-    "expo-linking": "~55.0.14",
+    "expo-linking": "~59.0.1",
     "expo-router": "~55.0.13",
     "expo-status-bar": "~55.0.5",
     "iamport-react-native": "workspace:*",
