@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@expo/metro-runtime": "~55.0.9",
-    "@react-navigation/native": "^7.2.2",
-    "@react-navigation/stack": "^7.8.10",
+    "@react-navigation/native": "^7.5.4",
+    "@react-navigation/stack": "^7.12.4",
     "expo": "~55.0.15",
     "expo-build-properties": "~55.0.13",
     "iamport-react-native": "workspace:*",
@@ -22,16 +22,16 @@
     "react-dom": "catalog:",
     "react-native": "catalog:",
     "react-native-gesture-handler": "^2.31.1",
-    "react-native-safe-area-context": "^5.7.0",
-    "react-native-web": "~0.21.0",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-web": "~0.22.0",
     "react-native-webview": "^13.16.1"
   },
   "private": true,
   "devDependencies": {
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "react-native-builder-bob": "^0.41.0",
-    "react-native-monorepo-config": "^0.3.3",
+    "react-native-builder-bob": "^0.44.2",
+    "react-native-monorepo-config": "^0.4.0",
     "typescript": "catalog:"
   }
 }
